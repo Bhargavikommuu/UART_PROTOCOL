@@ -1,4 +1,4 @@
-APB-UART  Verification using UVM
+**APB-UART  Verification using UVM**
 
 Overview
 
